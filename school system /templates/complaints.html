@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الشكاوى والتظلمات - مدرسة خالد</title>
+    <link rel="stylesheet" href="/school system /static/style.css">
+    <script src="/school system /static/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>مدرسة خالد</h1>
+    <h2>الشكاوى والتظلمات</h2>
+    <img src="/school system /static/photo /شكاوي.png" alt="الشكاوى" width="250">
+</header>
+
+<hr>
+
+<main>
+    <h2>تقديم شكوى طلابية</h2>
+
+    <form>
+        <label>اسم الطالب:</label>
+        <input type="text" name="student_name" required>
+
+        <br><br>
+        <label>الصف الدراسي:</label>
+        <input type="text" name="grade" required>
+
+        <br><br>
+        <label>السن:</label>
+        <input type="number" name="age" required>
+
+        <br><br>
+        <label>كود الطالب:</label>
+        <input type="text" name="student_code" required>
+
+        <br><br>
+        <label>تفاصيل المشكلة:</label>
+        <textarea name="complaint" rows="5" required></textarea>
+
+        <br><br>
+        <button type="submit">إرسال الشكوى</button>
+    </form>
+
+    <hr>
+
+    <h2>تقديم تظلم رسمي</h2>
+
+    <form>
+        <label>اسم مقدم التظلم:</label>
+        <input type="text" name="applicant_name" required>
+
+        <br><br>
+        <label>اسم الطالب:</label>
+        <input type="text" name="student_name" required>
+
+        <br><br>
+        <label>نوع التظلم:</label>
+        <select name="problem_type" required>
+            <option value="">اختر نوع التظلم</option>
+            <option value="admission">الالتحاق</option>
+            <option value="transfer">الانتقال</option>
+            <option value="finance">مالية</option>
+            <option value="staff">عضو هيئة تدريس</option>
+        </select>
+
+        <br><br>
+        <label>تفاصيل التظلم:</label>
+        <textarea name="problem_details" rows="5" required></textarea>
+
+        <br><br>
+        <button type="submit">إرسال التظلم</button>
+    </form>
+</main>
+
+<hr>
+
+<a href="/school system /templates/index.html"><button type="button">العودة للرئيسية</button></a>
+
+</body>
+</html>

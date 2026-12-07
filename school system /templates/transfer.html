@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>طلب الانتقال - مدرسة خالد</title>
+    <link rel="stylesheet" href="/school system /static/style.css"><script src="/school system /static/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>مدرسة خالد</h1>
+    <h2>طلب الانتقال إلى المدرسة</h2>
+    <p>نسعد بانضمامك إلى أسرتنا التعليمية</p>
+</header>
+
+<hr>
+
+<main>
+    <h2>بيانات طلب الانتقال</h2>
+
+    <form>
+        <label>اسم الطالب:</label>
+        <input type="text" name="student_name" required>
+
+        <br><br>
+        <label>اسم المدرسة السابقة:</label>
+        <input type="text" name="previous_school" required>
+
+        <br><br>
+        <label>سن الطالب:</label>
+        <input type="number" name="student_age" min="1" required>
+
+        <br><br>
+        <label>الرقم القومي لولي الأمر:</label>
+        <input type="text" name="parent_id" maxlength="14" required>
+
+        <br><br>
+        <p>هل تمت مراجعة التعليمات؟</p>
+        <input type="radio" name="reviewed" value="yes" required>
+        <label>نعم</label>
+        <input type="radio" name="reviewed" value="no">
+        <label>لا</label>
+
+        <br><br>
+        <label>تاريخ تقديم الطلب:</label>
+        <input type="date" name="application_date" required>
+
+        <br><br>
+        <button type="submit">إرسال طلب الانتقال</button>
+    </form>
+</main>
+
+<hr>
+
+<a href="/school system /templates/index.html"><button type="button">العودة للرئيسية</button></a>
+
+</body>
+</html>

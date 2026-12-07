@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الأنشطة والترفيه - مدرسة خالد</title>
+    <link rel="stylesheet" href="/school system /static/style.css">
+    <script src="/school system /static/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>مدرسة خالد</h1>
+    <h2>الأنشطة والترفيه</h2>
+    <img src="/school system /static/photo /الانشطه والترفيه.png" alt="الأنشطة" width="250">
+</header>
+
+<hr>
+
+<main>
+    <h2>فعاليات المدرسة</h2>
+
+    <ul>
+        <li>حفل تكريم الطلاب المتفوقين.</li>
+        <li>استقبال الطلاب الجدد.</li>
+        <li>الاحتفال بذكرى انتصارات أكتوبر.</li>
+        <li>رحلة إلى المتحف المصري الكبير والأهرامات.</li>
+    </ul>
+
+    <h2>الأنشطة المتاحة</h2>
+
+    <form>
+        <label>اسم الطالب:</label>
+        <input type="text" name="student_name" required>
+
+        <br><br>
+        <label>كود الطالب:</label>
+        <input type="text" name="student_code" required>
+
+        <br><br>
+        <label>الصف الدراسي:</label>
+        <input type="text" name="grade" required>
+
+        <br><br>
+        <label>سن الطالب:</label>
+        <input type="number" name="student_age" required>
+
+        <br><br>
+        <label>اختر النشاط:</label>
+        <select name="activity" required>
+            <option value="">اختر النشاط</option>
+            <option value="football">كرة القدم</option>
+            <option value="basketball">كرة السلة</option>
+            <option value="tennis">التنس</option>
+            <option value="martial_arts">الفنون القتالية</option>
+            <option value="singing">الغناء</option>
+            <option value="acting">التمثيل</option>
+        </select>
+
+        <br><br>
+        <button type="submit">إرسال طلب الاشتراك</button>
+    </form>
+</main>
+
+<hr>
+
+<a href="/school system /templates/index.html"><button type="button">العودة للرئيسية</button></a>
+
+</body>
+</html>

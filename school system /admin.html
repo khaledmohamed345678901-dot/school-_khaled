@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إدارة مدرسة خالد</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f5fa;
+            padding: 20px;
+            direction: rtl;
+        }
+
+        h1 {
+            text-align: center;
+            color: #155b91;
+        }
+
+        .student {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>بيانات الطلاب والطلبات</h1>
+
+    {% for record in records %}
+
+    <div class="student">
+
+        <h3>رقم الطلب: {{ record.id }}</h3>
+
+        <p>اسم الصفحة: {{ record.page }}</p>
+
+        <p>تاريخ الإرسال: {{ record.created_at }}</p>
+
+        <h4>بيانات الطالب:</h4>
+
+        <pre>{{ record.data }}</pre>
+
+    </div>
+
+    {% else %}
+
+    <h3>لا توجد بيانات محفوظة حتى الآن.</h3>
+
+    {% endfor %}
+
+</body>
+</html>

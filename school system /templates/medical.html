@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>الشئون الطبية والنفسية</title>
+    <link rel="stylesheet" href="/school system /static/style.css"><script src="/school system /static/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>الشئون الطبية والنفسية</h1>
+        <p>نهدف دائمًا إلى خدمتك والاهتمام بصحتك وسلامتك</p>
+    </header>
+
+    <main>
+
+        <section>
+            <img src="/school system /static/photo /الشئون الطبيه.png" alt="الشئون الطبية">
+
+            <h2>طلب مساعدة طبية أو نفسية</h2>
+            <p>يمكنك تسجيل حالتك أو طلب المساعدة من خلال ملء البيانات التالية:</p>
+
+            <form>
+
+                <label>اسم الطالب:</label>
+                <input type="text" name="student_name" required>
+
+                <label>عمر الطالب:</label>
+                <input type="number" name="age" required>
+
+                <label>الصف الدراسي:</label>
+                <input type="text" name="grade" required>
+
+                <label>كود الطالب:</label>
+                <input type="text" name="student_code" required>
+
+                <label>نوع المشكلة:</label>
+                <select name="problem_type" required>
+                    <option value="">اختر نوع المشكلة</option>
+                    <option value="إصابة جسدية">إصابة جسدية</option>
+                    <option value="مرض">مرض</option>
+                    <option value="حالة طارئة">حالة طارئة</option>
+                    <option value="دعم نفسي">دعم نفسي</option>
+                    <option value="أخرى">أخرى</option>
+                </select>
+
+                <label>تفاصيل المشكلة:</label>
+                <textarea name="details" rows="5" placeholder="اكتب تفاصيل المشكلة هنا..." required></textarea>
+
+                <button type="submit">إرسال الطلب</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>ملاحظة مهمة</h2>
+            <p>نحرص على التعامل مع جميع الطلبات الطبية والنفسية بسرعة واهتمام وسرية.</p>
+            <p>سيتم الرد على الطلب في أقرب وقت ممكن.</p>
+        </section>
+
+        <a href="/school system /templates/index.html">
+            <button type="button">العودة إلى الصفحة الرئيسية</button>
+        </a>
+
+    </main>
+
+</body>
+</html>

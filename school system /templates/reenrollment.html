@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>إعادة القيد - مدرسة خالد</title>
+    <link rel="stylesheet" href="/school system /static/style.css">
+    <script src="/school system /static/script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>مدرسة خالد</h1>
+    <h2>إعادة القيد</h2>
+    <img src="/school system /static/photo /قيد.png" alt="إعادة القيد" width="250">
+</header>
+
+<hr>
+
+<main>
+    <h2>شروط إعادة القيد</h2>
+    <ol>
+        <li>تقديم أسباب واضحة لطلب إعادة القيد.</li>
+        <li>أن تكون أسباب الفصل أو الانقطاع قابلة للمراجعة والقبول.</li>
+        <li>تقديم تعهد من ولي الأمر بالالتزام بقواعد المدرسة.</li>
+        <li>الموافقة على متابعة الأخصائي الاجتماعي لحالة الطالب.</li>
+    </ol>
+
+    <hr>
+
+    <h2>بيانات طلب إعادة القيد</h2>
+
+    <form>
+        <label>اسم الطالب:</label>
+        <input type="text" name="student_name" required>
+
+        <br><br>
+        <label>كود الطالب:</label>
+        <input type="text" name="student_code" required>
+
+        <br><br>
+        <label>الصف الدراسي:</label>
+        <input type="text" name="grade" required>
+
+        <br><br>
+        <label>الرقم القومي لولي الأمر:</label>
+        <input type="text" name="parent_id" maxlength="14" required>
+
+        <br><br>
+        <p>هل تمت مراجعة الشروط؟</p>
+        <input type="radio" name="reviewed" value="yes" required>
+        <label>نعم</label>
+        <input type="radio" name="reviewed" value="no">
+        <label>لا</label>
+
+        <br><br>
+        <button type="submit">إرسال طلب إعادة القيد</button>
+    </form>
+</main>
+
+<hr>
+
+<a href="/school system /templates/index.html"><button type="button">العودة للرئيسية</button></a>
+
+</body>
+</html>

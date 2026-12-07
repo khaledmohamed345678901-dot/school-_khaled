@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>الالتحاق بالمدرسة</title>
+
+    <link rel="stylesheet" href="/school system /static/style.css">
+    <script src="/school system /static/script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>الالتحاق بمدرسة خالد</h1>
+    <p>نرحب بكم ونتمنى لكم مستقبلًا دراسيًا مميزًا</p>
+</header>
+
+<main>
+
+    <section>
+
+        <img src="/school system /static/photo /طلب الالتحاق.jpg" alt="طلب الالتحاق">
+
+        <h2>شروط الالتحاق بالمدرسة</h2>
+
+        <ul>
+            <li>تقديم جميع الأوراق والمستندات المطلوبة.</li>
+            <li>تسجيل البيانات الشخصية للطالب بشكل صحيح.</li>
+            <li>تقديم بيانات ولي الأمر.</li>
+            <li>الالتزام بتعليمات المدرسة.</li>
+        </ul>
+
+    </section>
+
+    <section>
+
+        <h2>استمارة طلب الالتحاق</h2>
+
+        <form>
+
+            <label>اسم الطالب:</label>
+            <input type="text" name="student_name" required>
+
+            <label>الرقم القومي لولي الأمر:</label>
+            <input type="text" name="parent_id" maxlength="14" required>
+
+            <label>عمر الطالب:</label>
+            <input type="number" name="age" min="1" max="6" required>
+
+            <label>هل اطلعت على التعليمات؟</label>
+
+            <label>
+                <input type="radio" name="instructions" value="نعم" required>
+                نعم
+            </label>
+
+            <label>
+                <input type="radio" name="instructions" value="لا">
+                لا
+            </label>
+
+            <label>تاريخ تقديم الطلب:</label>
+            <input type="date" name="application_date" required>
+
+            <button type="submit">إرسال طلب الالتحاق</button>
+
+        </form>
+
+    </section>
+
+    <section>
+        <h2>تنبيه مهم</h2>
+        <p>سيتم مراجعة طلب الالتحاق وإبلاغ ولي الأمر بنتيجة الطلب بعد الانتهاء من إجراءات التقديم.</p>
+    </section>
+
+    <a href="/">
+        <button type="button">العودة إلى الصفحة الرئيسية</button>
+    </a>
+
+</main>
+
+<footer>
+    <p>مدرسة خالد - نسعى دائمًا لخدمة طلابنا</p>
+</footer>
+
+</body>
+</html>

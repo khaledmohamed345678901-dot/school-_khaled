@@ -1,0 +1,292 @@
+
+/* الإعدادات العامة */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 15px;
+    font-family: Arial, Tahoma, sans-serif;
+    direction: rtl;
+    text-align: center;
+    background-color: #f2f7fc;
+    color: #26384a;
+    line-height: 1.8;
+}
+
+/* رأس الصفحة */
+
+header {
+    background-color: #ffffff;
+    padding: 25px 15px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border-bottom: 5px solid #1769aa;
+}
+
+header h1 {
+    color: #07559b;
+    font-size: 32px;
+    margin: 5px 0;
+}
+
+header h2 {
+    color: #1769aa;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+header p {
+    color: #536b80;
+    font-size: 17px;
+}
+
+/* العناوين */
+
+h1, h2, h3 {
+    color: #07559b;
+}
+
+h2 {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+h3 {
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+/* الأقسام */
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    border: 1px solid #d6e5f3;
+    box-shadow: 0 3px 10px rgba(20, 75, 120, 0.08);
+}
+
+/* الصور */
+
+img {
+    display: block;
+    max-width: 100%;
+    width: 220px;
+    height: 160px;
+    object-fit: contain;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+/* صورة المدرسة الرئيسية */
+
+header img {
+    width: 300px;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* النصوص */
+
+p {
+    font-size: 16px;
+}
+
+/* القوائم */
+
+ul, ol {
+    text-align: right;
+    padding-right: 35px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+/* الروابط */
+
+a {
+    color: #075da8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #003d70;
+    text-decoration: underline;
+}
+
+/* الأزرار */
+
+button {
+    background-color: #0866ad;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #03477e;
+}
+
+/* حقول النماذج */
+
+form {
+    background-color: #f8fbff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: right;
+}
+
+label {
+    display: inline-block;
+    margin: 5px 0;
+    font-weight: bold;
+    color: #234d70;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #b8cee2;
+    border-radius: 7px;
+    background-color: #ffffff;
+    font-size: 16px;
+    font-family: Arial, Tahoma, sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0866ad;
+    box-shadow: 0 0 5px rgba(8, 102, 173, 0.2);
+}
+
+/* أزرار الاختيار */
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin: 8px;
+}
+
+/* زر إرسال النموذج */
+
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    margin: 20px auto 5px;
+}
+
+/* الخطوط الفاصلة */
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #c6dced;
+    margin: 25px 0;
+}
+
+/* الرسائل */
+
+#warningMessage {
+    background-color: #eaf3fb;
+    color: #07559b;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #b8d4ed;
+    margin: 20px 0;
+}
+
+/* تذييل الصفحة */
+
+footer {
+    background-color: #07559b;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+footer p {
+    color: #ffffff;
+}
+
+/* الجداول */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #c6dced;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #0866ad;
+    color: #ffffff;
+}
+
+/* تنسيق الموبايل */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header h2 {
+        font-size: 19px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    img {
+        width: 180px;
+        height: 140px;
+    }
+
+    header img {
+        width: 250px;
+        height: 170px;
+    }
+
+    button {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    form {
+        padding: 12px;
+    }
+}
